@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-30",
-  "n_samples": 4217,
-  "always_up_21d": 0.5416,
-  "always_up_63d": 0.5753,
-  "rf_21d_accuracy": 0.7045,
+  "as_of": "2026-12-01",
+  "n_samples": 4218,
+  "always_up_21d": 0.5415,
+  "always_up_63d": 0.5752,
+  "rf_21d_accuracy": 0.7062,
   "rf_21d_confusion": [
     [
-      58,
+      59,
       25
     ],
     [
@@ -14,10 +14,10 @@
       66
     ]
   ],
-  "rf_63d_accuracy": 0.8276,
+  "rf_63d_accuracy": 0.8286,
   "rf_63d_confusion": [
     [
-      58,
+      59,
       11
     ],
     [
@@ -29,71 +29,71 @@
   "feature_importance": [
     {
       "name": "实际利率(10Y TIPS)",
-      "imp": 0.1332
+      "imp": 0.1338
     },
     {
       "name": "人民币1年趋势",
-      "imp": 0.1153
+      "imp": 0.1158
     },
     {
       "name": "美元1年趋势",
-      "imp": 0.0802
+      "imp": 0.0808
     },
     {
       "name": "沪金60日波动率",
-      "imp": 0.0749
+      "imp": 0.0754
     },
     {
       "name": "沪金年化动量(1年)",
-      "imp": 0.0675
+      "imp": 0.0669
     },
     {
       "name": "沪金60日收益",
-      "imp": 0.0516
+      "imp": 0.0507
     },
     {
       "name": "黄金隐含波动率(GVZ)",
-      "imp": 0.0514
+      "imp": 0.0506
     },
     {
       "name": "沪金20日收益",
-      "imp": 0.0502
+      "imp": 0.0505
     },
     {
       "name": "国际金价1年收益",
-      "imp": 0.0445
+      "imp": 0.0451
     },
     {
       "name": "标普1年收益",
-      "imp": 0.0433
-    },
-    {
-      "name": "VIX波动率",
-      "imp": 0.0377
+      "imp": 0.0421
     },
     {
       "name": "人民币20日变化",
-      "imp": 0.037
+      "imp": 0.0377
+    },
+    {
+      "name": "VIX波动率",
+      "imp": 0.0365
     },
     {
       "name": "实际利率60日变化",
-      "imp": 0.0344
-    },
-    {
-      "name": "国际金价60日收益",
       "imp": 0.0339
     },
     {
+      "name": "国际金价60日收益",
+      "imp": 0.0334
+    },
+    {
       "name": "标普60日收益",
-      "imp": 0.0326
+      "imp": 0.0332
     },
     {
       "name": "沪金20日波动率",
-      "imp": 0.0318
+      "imp": 0.0326
     },
     {
       "name": "标普20日收益",
-      "imp": 0.0264
+      "imp": 0.0263
     },
     {
       "name": "国际金价20日收益",
@@ -101,7 +101,7 @@
     },
     {
       "name": "VIX 20日变化",
-      "imp": 0.0154
+      "imp": 0.0155
     },
     {
       "name": "美元20日变化",
@@ -109,60 +109,60 @@
     },
     {
       "name": "国内溢价60日变化",
-      "imp": 0.0087
+      "imp": 0.0088
     }
   ],
   "factor_scores": [
     {
       "name": "国际金价动量(1年)",
-      "value": -0.2776,
-      "score": 1.5,
+      "value": -0.2559,
+      "score": 1.7,
       "direction": "bullish"
     },
     {
       "name": "人民币年趋势(贬值利多)",
-      "value": -0.0435,
-      "score": 5.0,
+      "value": -0.034,
+      "score": 8.2,
       "direction": "bullish"
     },
     {
       "name": "实际利率",
-      "value": 2.73,
-      "score": 2.3,
+      "value": 2.79,
+      "score": 2.0,
       "direction": "bearish"
     },
     {
       "name": "美元趋势(1年)",
-      "value": 0.046,
-      "score": 1.8,
+      "value": 0.041,
+      "score": 2.3,
       "direction": "bearish"
     },
     {
       "name": "波动率/避险",
-      "value": 26.8,
-      "score": 8.1,
+      "value": 23.81,
+      "score": 7.3,
       "direction": "bullish"
     },
     {
       "name": "黄金隐含波动率",
-      "value": 35.84,
-      "score": 6.1,
+      "value": 31.78,
+      "score": 5.7,
       "direction": "bullish"
     },
     {
       "name": "标普(1年)",
-      "value": 0.0914,
-      "score": 6.0,
+      "value": 0.1205,
+      "score": 5.3,
       "direction": "bearish"
     }
   ],
-  "latest_P_up_21d": 0.2004,
-  "latest_P_up_63d": 0.2697,
-  "latest_gold": 796.4,
-  "latest_pred_ret_21d": -3.26,
+  "latest_P_up_21d": 0.1924,
+  "latest_P_up_63d": 0.1985,
+  "latest_gold": 782.68,
+  "latest_pred_ret_21d": -3.89,
   "latest_pred_ret_21d_band": 3.97,
-  "latest_target_price_21d": 770.44,
-  "latest_pred_ret_63d": -0.1,
-  "latest_pred_ret_63d_band": 7.2,
-  "latest_target_price_63d": 795.61
+  "latest_target_price_21d": 752.23,
+  "latest_pred_ret_63d": -0.32,
+  "latest_pred_ret_63d_band": 7.21,
+  "latest_target_price_63d": 780.15
 }
