@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-03",
-  "n_samples": 3819,
-  "wgc_21d_accuracy": 0.4965,
+  "as_of": "2026-12-04",
+  "n_samples": 3820,
+  "wgc_21d_accuracy": 0.4967,
   "rf_21d_accuracy": 0.7215,
   "rf_21d_confusion": [
     [
@@ -28,85 +28,85 @@
   "feature_importance": [
     {
       "name": "实际利率(10Y TIPS)",
-      "imp": 0.1376
+      "imp": 0.1399
     },
     {
       "name": "央行年净购金(吨)",
-      "imp": 0.0965
+      "imp": 0.0973
     },
     {
       "name": "美元1年趋势",
-      "imp": 0.0851
+      "imp": 0.0854
     },
     {
       "name": "标普60日收益",
-      "imp": 0.0813
+      "imp": 0.0803
     },
     {
       "name": "标普1年收益",
-      "imp": 0.0793
+      "imp": 0.0781
     },
     {
       "name": "金价60日波动率",
-      "imp": 0.0727
+      "imp": 0.0734
     },
     {
       "name": "金价60日收益",
-      "imp": 0.0643
+      "imp": 0.064
     },
     {
       "name": "黄金隐含波动率(GVZ)",
-      "imp": 0.0627
+      "imp": 0.0626
     },
     {
       "name": "金价年化动量(1年)",
-      "imp": 0.0611
+      "imp": 0.0608
     },
     {
       "name": "实际利率60日变化",
-      "imp": 0.0521
-    },
-    {
-      "name": "金价20日波动率",
-      "imp": 0.0412
+      "imp": 0.0515
     },
     {
       "name": "金价20日收益",
-      "imp": 0.0406
+      "imp": 0.0415
+    },
+    {
+      "name": "金价20日波动率",
+      "imp": 0.0404
     },
     {
       "name": "标普20日收益",
-      "imp": 0.0375
+      "imp": 0.0376
     },
     {
       "name": "VIX波动率",
-      "imp": 0.0368
+      "imp": 0.0359
     },
     {
       "name": "美元20日变化",
-      "imp": 0.0286
+      "imp": 0.0289
     },
     {
       "name": "VIX 20日变化",
-      "imp": 0.0226
+      "imp": 0.0225
     }
   ],
   "factor_scores": [
     {
       "name": "价格动量(1年)",
-      "value": -0.2766,
-      "score": 1.5,
+      "value": -0.2995,
+      "score": 1.4,
       "direction": "bullish"
     },
     {
       "name": "实际利率",
       "value": 2.91,
-      "score": 1.3,
+      "score": 1.4,
       "direction": "bearish"
     },
     {
       "name": "美元趋势(1年)",
-      "value": 0.0516,
+      "value": 0.0523,
       "score": 0.6,
       "direction": "bearish"
     },
@@ -124,18 +124,18 @@
     },
     {
       "name": "标普(1年)",
-      "value": 0.0791,
-      "score": 6.0,
+      "value": 0.0929,
+      "score": 5.8,
       "direction": "bearish"
     }
   ],
-  "latest_P_up_21d": 0.2126,
-  "latest_P_up_63d": 0.3137,
-  "latest_gold": 3757.4,
-  "latest_pred_ret_21d": -2.88,
+  "latest_P_up_21d": 0.2039,
+  "latest_P_up_63d": 0.2847,
+  "latest_gold": 3676.2,
+  "latest_pred_ret_21d": -2.73,
   "latest_pred_ret_21d_band": 4.42,
-  "latest_target_price_21d": 3649.02,
-  "latest_pred_ret_63d": 7.34,
+  "latest_target_price_21d": 3575.69,
+  "latest_pred_ret_63d": 7.39,
   "latest_pred_ret_63d_band": 7.86,
-  "latest_target_price_63d": 4033.37
+  "latest_target_price_63d": 3947.89
 }
