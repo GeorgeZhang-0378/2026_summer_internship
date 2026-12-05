@@ -28,27 +28,27 @@
   "feature_importance": [
     {
       "name": "实际利率(10Y TIPS)",
-      "imp": 0.1399
+      "imp": 0.14
     },
     {
       "name": "央行年净购金(吨)",
-      "imp": 0.0973
+      "imp": 0.0972
     },
     {
       "name": "美元1年趋势",
-      "imp": 0.0854
+      "imp": 0.0853
     },
     {
       "name": "标普60日收益",
-      "imp": 0.0803
+      "imp": 0.0802
     },
     {
       "name": "标普1年收益",
-      "imp": 0.0781
+      "imp": 0.078
     },
     {
       "name": "金价60日波动率",
-      "imp": 0.0734
+      "imp": 0.0738
     },
     {
       "name": "金价60日收益",
@@ -56,7 +56,7 @@
     },
     {
       "name": "黄金隐含波动率(GVZ)",
-      "imp": 0.0626
+      "imp": 0.0625
     },
     {
       "name": "金价年化动量(1年)",
@@ -76,32 +76,32 @@
     },
     {
       "name": "标普20日收益",
-      "imp": 0.0376
+      "imp": 0.0378
     },
     {
       "name": "VIX波动率",
-      "imp": 0.0359
+      "imp": 0.0358
     },
     {
       "name": "美元20日变化",
-      "imp": 0.0289
+      "imp": 0.029
     },
     {
       "name": "VIX 20日变化",
-      "imp": 0.0225
+      "imp": 0.0224
     }
   ],
   "factor_scores": [
     {
       "name": "价格动量(1年)",
-      "value": -0.2995,
-      "score": 1.4,
+      "value": -0.2721,
+      "score": 1.6,
       "direction": "bullish"
     },
     {
       "name": "实际利率",
-      "value": 2.91,
-      "score": 1.4,
+      "value": 2.95,
+      "score": 1.2,
       "direction": "bearish"
     },
     {
@@ -112,14 +112,14 @@
     },
     {
       "name": "波动率/避险",
-      "value": 18.38,
-      "score": 4.7,
+      "value": 18.46,
+      "score": 4.8,
       "direction": "bullish"
     },
     {
       "name": "黄金隐含波动率",
-      "value": 28.26,
-      "score": 5.1,
+      "value": 29.18,
+      "score": 5.2,
       "direction": "bullish"
     },
     {
@@ -129,13 +129,13 @@
       "direction": "bearish"
     }
   ],
-  "latest_P_up_21d": 0.2039,
-  "latest_P_up_63d": 0.2847,
-  "latest_gold": 3676.2,
-  "latest_pred_ret_21d": -2.73,
+  "latest_P_up_21d": 0.1905,
+  "latest_P_up_63d": 0.2912,
+  "latest_gold": 3820.1,
+  "latest_pred_ret_21d": -2.6,
   "latest_pred_ret_21d_band": 4.42,
-  "latest_target_price_21d": 3575.69,
+  "latest_target_price_21d": 3720.73,
   "latest_pred_ret_63d": 7.39,
   "latest_pred_ret_63d_band": 7.86,
-  "latest_target_price_63d": 3947.89
+  "latest_target_price_63d": 4102.43
 }
