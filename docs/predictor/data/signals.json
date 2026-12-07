@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-04",
-  "n_samples": 3820,
-  "wgc_21d_accuracy": 0.4967,
+  "as_of": "2026-12-07",
+  "n_samples": 3821,
+  "wgc_21d_accuracy": 0.4968,
   "rf_21d_accuracy": 0.7215,
   "rf_21d_confusion": [
     [
@@ -28,51 +28,51 @@
   "feature_importance": [
     {
       "name": "实际利率(10Y TIPS)",
-      "imp": 0.1396
+      "imp": 0.1395
     },
     {
       "name": "央行年净购金(吨)",
-      "imp": 0.0967
+      "imp": 0.0966
     },
     {
       "name": "美元1年趋势",
-      "imp": 0.0849
+      "imp": 0.0851
     },
     {
       "name": "标普60日收益",
-      "imp": 0.0805
+      "imp": 0.0796
     },
     {
       "name": "标普1年收益",
-      "imp": 0.0785
+      "imp": 0.0791
     },
     {
       "name": "金价60日波动率",
-      "imp": 0.0732
+      "imp": 0.0734
     },
     {
       "name": "金价60日收益",
-      "imp": 0.0642
+      "imp": 0.0651
     },
     {
       "name": "黄金隐含波动率(GVZ)",
-      "imp": 0.0629
+      "imp": 0.0625
     },
     {
       "name": "金价年化动量(1年)",
-      "imp": 0.0601
+      "imp": 0.0605
     },
     {
       "name": "实际利率60日变化",
-      "imp": 0.0509
+      "imp": 0.0519
     },
     {
       "name": "金价20日收益",
-      "imp": 0.0425
+      "imp": 0.0417
     },
     {
       "name": "金价20日波动率",
-      "imp": 0.0406
+      "imp": 0.04
     },
     {
       "name": "标普20日收益",
@@ -80,7 +80,7 @@
     },
     {
       "name": "VIX波动率",
-      "imp": 0.0364
+      "imp": 0.0358
     },
     {
       "name": "美元20日变化",
@@ -94,7 +94,7 @@
   "factor_scores": [
     {
       "name": "价格动量(1年)",
-      "value": -0.2791,
+      "value": -0.2809,
       "score": 1.5,
       "direction": "bullish"
     },
@@ -129,13 +129,13 @@
       "direction": "bearish"
     }
   ],
-  "latest_P_up_21d": 0.2361,
-  "latest_P_up_63d": 0.2873,
-  "latest_gold": 3783.3,
-  "latest_pred_ret_21d": 2.52,
+  "latest_P_up_21d": 0.2087,
+  "latest_P_up_63d": 0.2823,
+  "latest_gold": 3795.1,
+  "latest_pred_ret_21d": 2.05,
   "latest_pred_ret_21d_band": 4.42,
-  "latest_target_price_21d": 3878.58,
-  "latest_pred_ret_63d": 7.4,
+  "latest_target_price_21d": 3872.94,
+  "latest_pred_ret_63d": 7.53,
   "latest_pred_ret_63d_band": 7.86,
-  "latest_target_price_63d": 4063.24
+  "latest_target_price_63d": 4081.0
 }
