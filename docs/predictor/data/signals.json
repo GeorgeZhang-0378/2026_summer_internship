@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-23",
-  "n_samples": 3833,
-  "wgc_21d_accuracy": 0.498,
+  "as_of": "2026-12-24",
+  "n_samples": 3834,
+  "wgc_21d_accuracy": 0.4979,
   "rf_21d_accuracy": 0.7215,
   "rf_21d_confusion": [
     [
@@ -28,114 +28,114 @@
   "feature_importance": [
     {
       "name": "实际利率(10Y TIPS)",
-      "imp": 0.1472
+      "imp": 0.1442
     },
     {
       "name": "央行年净购金(吨)",
-      "imp": 0.097
-    },
-    {
-      "name": "标普60日收益",
-      "imp": 0.0794
+      "imp": 0.098
     },
     {
       "name": "标普1年收益",
-      "imp": 0.0791
+      "imp": 0.0794
     },
     {
-      "name": "美元1年趋势",
+      "name": "标普60日收益",
       "imp": 0.0785
     },
     {
+      "name": "美元1年趋势",
+      "imp": 0.0784
+    },
+    {
       "name": "金价60日波动率",
-      "imp": 0.0723
+      "imp": 0.0751
     },
     {
       "name": "金价60日收益",
-      "imp": 0.0633
+      "imp": 0.0623
     },
     {
       "name": "黄金隐含波动率(GVZ)",
-      "imp": 0.0622
+      "imp": 0.0618
     },
     {
       "name": "金价年化动量(1年)",
-      "imp": 0.0616
+      "imp": 0.0611
     },
     {
       "name": "实际利率60日变化",
-      "imp": 0.0519
+      "imp": 0.0502
     },
     {
       "name": "金价20日收益",
-      "imp": 0.0423
-    },
-    {
-      "name": "金价20日波动率",
-      "imp": 0.0395
+      "imp": 0.0439
     },
     {
       "name": "VIX波动率",
-      "imp": 0.0381
+      "imp": 0.039
     },
     {
       "name": "标普20日收益",
-      "imp": 0.0369
+      "imp": 0.0385
+    },
+    {
+      "name": "金价20日波动率",
+      "imp": 0.0384
     },
     {
       "name": "美元20日变化",
-      "imp": 0.0322
+      "imp": 0.0314
     },
     {
       "name": "VIX 20日变化",
-      "imp": 0.0186
+      "imp": 0.0198
     }
   ],
   "factor_scores": [
     {
       "name": "价格动量(1年)",
-      "value": -0.2939,
-      "score": 1.7,
+      "value": -0.2791,
+      "score": 1.8,
       "direction": "bullish"
     },
     {
       "name": "实际利率",
-      "value": 2.87,
-      "score": 1.7,
+      "value": 2.86,
+      "score": 1.8,
       "direction": "bearish"
     },
     {
       "name": "美元趋势(1年)",
-      "value": 0.0506,
-      "score": 1.1,
+      "value": 0.0442,
+      "score": 1.4,
       "direction": "bearish"
     },
     {
       "name": "波动率/避险",
-      "value": 17.0,
-      "score": 4.1,
+      "value": 17.35,
+      "score": 4.3,
       "direction": "bullish"
     },
     {
       "name": "黄金隐含波动率",
-      "value": 27.72,
-      "score": 5.0,
+      "value": 27.8,
+      "score": 5.1,
       "direction": "bullish"
     },
     {
       "name": "标普(1年)",
-      "value": 0.1212,
+      "value": 0.1195,
       "score": 5.2,
       "direction": "bearish"
     }
   ],
-  "latest_P_up_21d": 0.1504,
-  "latest_P_up_63d": 0.1869,
-  "latest_gold": 3619.3,
-  "latest_pred_ret_21d": -0.95,
+  "latest_P_up_21d": 0.1801,
+  "latest_P_up_63d": 0.1797,
+  "latest_gold": 3649.0,
+  "latest_pred_ret_21d": 0.38,
   "latest_pred_ret_21d_band": 4.42,
-  "latest_target_price_21d": 3585.08,
-  "latest_pred_ret_63d": 7.04,
+  "latest_target_price_21d": 3662.98,
+  "latest_pred_ret_63d": 7.41,
   "latest_pred_ret_63d_band": 7.91,
-  "latest_target_price_63d": 3874.22
+  "latest_target_price_63d": 3919.34
 }
