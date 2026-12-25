@@ -28,47 +28,47 @@
   "feature_importance": [
     {
       "name": "实际利率(10Y TIPS)",
-      "imp": 0.1442
+      "imp": 0.1436
     },
     {
       "name": "央行年净购金(吨)",
-      "imp": 0.098
-    },
-    {
-      "name": "标普1年收益",
-      "imp": 0.0794
+      "imp": 0.0983
     },
     {
       "name": "标普60日收益",
-      "imp": 0.0785
+      "imp": 0.0791
     },
     {
       "name": "美元1年趋势",
-      "imp": 0.0784
+      "imp": 0.0789
+    },
+    {
+      "name": "标普1年收益",
+      "imp": 0.0788
     },
     {
       "name": "金价60日波动率",
-      "imp": 0.0751
-    },
-    {
-      "name": "金价60日收益",
-      "imp": 0.0623
+      "imp": 0.0743
     },
     {
       "name": "黄金隐含波动率(GVZ)",
-      "imp": 0.0618
+      "imp": 0.0619
+    },
+    {
+      "name": "金价60日收益",
+      "imp": 0.0619
     },
     {
       "name": "金价年化动量(1年)",
-      "imp": 0.0611
+      "imp": 0.0612
     },
     {
       "name": "实际利率60日变化",
-      "imp": 0.0502
+      "imp": 0.0509
     },
     {
       "name": "金价20日收益",
-      "imp": 0.0439
+      "imp": 0.0437
     },
     {
       "name": "VIX波动率",
@@ -76,15 +76,15 @@
     },
     {
       "name": "标普20日收益",
-      "imp": 0.0385
+      "imp": 0.0386
     },
     {
       "name": "金价20日波动率",
-      "imp": 0.0384
+      "imp": 0.0385
     },
     {
       "name": "美元20日变化",
-      "imp": 0.0314
+      "imp": 0.0315
     },
     {
       "name": "VIX 20日变化",
@@ -94,7 +94,7 @@
   "factor_scores": [
     {
       "name": "价格动量(1年)",
-      "value": -0.2791,
+      "value": -0.2796,
       "score": 1.8,
       "direction": "bullish"
     },
@@ -112,30 +112,30 @@
     },
     {
       "name": "波动率/避险",
-      "value": 17.35,
-      "score": 4.3,
+      "value": 15.68,
+      "score": 3.5,
       "direction": "bullish"
     },
     {
       "name": "黄金隐含波动率",
-      "value": 27.8,
-      "score": 5.1,
+      "value": 26.96,
+      "score": 4.9,
       "direction": "bullish"
     },
     {
       "name": "标普(1年)",
-      "value": 0.1195,
-      "score": 5.2,
+      "value": 0.1323,
+      "score": 4.9,
       "direction": "bearish"
     }
   ],
-  "latest_P_up_21d": 0.1801,
-  "latest_P_up_63d": 0.1797,
-  "latest_gold": 3649.0,
-  "latest_pred_ret_21d": 0.38,
+  "latest_P_up_21d": 0.1756,
+  "latest_P_up_63d": 0.1862,
+  "latest_gold": 3646.7,
+  "latest_pred_ret_21d": -0.92,
   "latest_pred_ret_21d_band": 4.42,
-  "latest_target_price_21d": 3662.98,
+  "latest_target_price_21d": 3613.18,
   "latest_pred_ret_63d": 7.41,
   "latest_pred_ret_63d_band": 7.91,
-  "latest_target_price_63d": 3919.34
+  "latest_target_price_63d": 3916.87
 }
