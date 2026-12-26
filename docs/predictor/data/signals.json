@@ -124,18 +124,18 @@
     },
     {
       "name": "标普(1年)",
-      "value": 0.1323,
-      "score": 4.9,
+      "value": 0.1394,
+      "score": 4.8,
       "direction": "bearish"
     }
   ],
-  "latest_P_up_21d": 0.1756,
-  "latest_P_up_63d": 0.1862,
+  "latest_P_up_21d": 0.1706,
+  "latest_P_up_63d": 0.1886,
   "latest_gold": 3646.7,
-  "latest_pred_ret_21d": -0.92,
+  "latest_pred_ret_21d": -1.78,
   "latest_pred_ret_21d_band": 4.42,
-  "latest_target_price_21d": 3613.18,
-  "latest_pred_ret_63d": 7.41,
+  "latest_target_price_21d": 3581.79,
+  "latest_pred_ret_63d": 7.38,
   "latest_pred_ret_63d_band": 7.91,
-  "latest_target_price_63d": 3916.87
+  "latest_target_price_63d": 3915.93
 }
